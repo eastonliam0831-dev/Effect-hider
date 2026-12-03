@@ -24,7 +24,8 @@ public class EffectHiderConfigScreen extends Screen {
         int cx = this.width / 2;
         int y = this.height / 4;
 
-        this.addRenderableWidget(new StringWidget(cx - 100, 20, 200, 12, this.title, this.font).alignCenter());
+        int titleWidth = this.font.width(this.title);
+        this.addRenderableWidget(new StringWidget(cx - titleWidth / 2, 20, titleWidth, 12, this.title, this.font));
 
         modeButton = this.addRenderableWidget(Button.builder(modeText(), b -> {
             cfg.mode = cfg.mode.next();
