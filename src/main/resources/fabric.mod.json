@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "effecthider",
+  "version": "${version}",
+  "name": "Effect HUD Hider",
+  "description": "Hide or shrink the status effect icons at the top of the screen. Configurable from Mod Menu.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.effecthider.EffectHiderMod"
+    ],
+    "modmenu": [
+      "com.effecthider.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "effecthider.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
